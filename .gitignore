@@ -1,0 +1,7 @@
+node_modules/
+.env
+localLogDatabase/
+centralLogDatabase/
+.next/
+dist/
+build/

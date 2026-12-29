@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="CRPF IT Log Analyzer — Blockchain log integrity (Truffle/IPFS), Next.js admin &amp; ML threat scoring">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0c1022"/>
+      <stop offset="100%" stop-color="#172047"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="22%" cy="32%" r="48%">
+      <stop offset="0%" stop-color="rgba(129,140,248,0.18)"/>
+      <stop offset="100%" stop-color="#0c1022" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.15" fill="#94a3b8" fill-opacity="0.16"/>
+    </pattern>
+    <clipPath id="clip">
+      <rect x="0" y="0" width="1200" height="420" rx="20"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect x="0" y="0" width="1200" height="420" fill="url(#bg)"/>
+    <rect x="0" y="0" width="1200" height="420" fill="url(#dots)"/>
+    <rect x="0" y="0" width="1200" height="420" fill="url(#glow)"/>
+    <rect x="0" y="0" width="1200" height="5" fill="url(#bar)"/>
+
+    <!-- Category pill -->
+    <rect x="64" y="64" width="210" height="28" rx="14" fill="#818cf8" fill-opacity="0.16" stroke="#818cf8" stroke-opacity="0.55" stroke-width="1"/>
+    <circle cx="80" cy="78" r="4" fill="#818cf8"/>
+    <text x="93" y="82.5" fill="#818cf8" font-family="Consolas,Fira Code,ui-monospace,monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">SECURITY &amp; BLOCKCHAIN</text>
+
+    <!-- Title & subtitle -->
+    <text x="64" y="156" fill="#f8fafc" font-family="Segoe UI,Inter,system-ui,Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-0.6">CRPF IT Log Analyzer</text>
+    <text x="64" y="212" fill="#cbd5e1" font-family="Segoe UI,Inter,system-ui,Arial,sans-serif" font-size="18.5" font-weight="400">Blockchain log integrity (Truffle/IPFS), Next.js admin &amp;</text><text x="64" y="240" fill="#cbd5e1" font-family="Segoe UI,Inter,system-ui,Arial,sans-serif" font-size="18.5" font-weight="400">ML threat scoring</text>
+
+    <!-- Tech pills -->
+    <rect x="64" y="296" width="83" height="32" rx="16" fill="#0f172a" fill-opacity="0.82" stroke="#818cf8" stroke-opacity="0.48" stroke-width="1.2"/><text x="105.5" y="316.5" text-anchor="middle" fill="#e2e8f0" font-family="Consolas,Fira Code,ui-monospace,monospace" font-size="12.5" font-weight="600">Express</text><rect x="157" y="296" width="124" height="32" rx="16" fill="#0f172a" fill-opacity="0.82" stroke="#818cf8" stroke-opacity="0.48" stroke-width="1.2"/><text x="219.0" y="316.5" text-anchor="middle" fill="#e2e8f0" font-family="Consolas,Fira Code,ui-monospace,monospace" font-size="12.5" font-weight="600">Truffle/IPFS</text><rect x="291" y="296" width="83" height="32" rx="16" fill="#0f172a" fill-opacity="0.82" stroke="#818cf8" stroke-opacity="0.48" stroke-width="1.2"/><text x="332.5" y="316.5" text-anchor="middle" fill="#e2e8f0" font-family="Consolas,Fira Code,ui-monospace,monospace" font-size="12.5" font-weight="600">Next.js</text><rect x="384" y="296" width="72" height="32" rx="16" fill="#0f172a" fill-opacity="0.82" stroke="#818cf8" stroke-opacity="0.48" stroke-width="1.2"/><text x="420.0" y="316.5" text-anchor="middle" fill="#e2e8f0" font-family="Consolas,Fira Code,ui-monospace,monospace" font-size="12.5" font-weight="600">ML</text>
+
+    <!-- Footer repo tag -->
+    <text x="64" y="384" fill="#64748b" font-family="Consolas,Fira Code,ui-monospace,monospace" font-size="12.5">github.com/Dinesh123207/final-code-hvac</text>
+
+    <!-- Right-side bespoke motif -->
+    
+    <g transform="translate(768,58)">
+      <rect x="0" y="0" width="380" height="304" rx="18" fill="#0b1024" fill-opacity="0.72" stroke="#818cf8" stroke-opacity="0.35" stroke-width="1.5"/>
+      <line x1="94" y1="112" x2="190" y2="74" stroke="#38bdf8" stroke-width="2" stroke-opacity="0.65"/>
+      <line x1="190" y1="74" x2="286" y2="112" stroke="#38bdf8" stroke-width="2" stroke-opacity="0.65"/>
+      <line x1="94" y1="112" x2="94" y2="198" stroke="#818cf8" stroke-width="2" stroke-opacity="0.65"/>
+      <line x1="286" y1="112" x2="286" y2="198" stroke="#818cf8" stroke-width="2" stroke-opacity="0.65"/>
+      <line x1="94" y1="198" x2="190" y2="238" stroke="#38bdf8" stroke-width="2" stroke-opacity="0.65"/>
+      <line x1="286" y1="198" x2="190" y2="238" stroke="#38bdf8" stroke-width="2" stroke-opacity="0.65"/>
+      <line x1="94" y1="112" x2="190" y2="156" stroke="#818cf8" stroke-width="1.6" stroke-dasharray="4 4"/>
+      <line x1="286" y1="112" x2="190" y2="156" stroke="#818cf8" stroke-width="1.6" stroke-dasharray="4 4"/>
+      <line x1="190" y1="156" x2="190" y2="238" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="4 4"/>
+      <polygon points="190,46 218,62 218,90 190,106 162,90 162,62" fill="#172047" stroke="#818cf8" stroke-width="2"/>
+      <polygon points="94,84 122,100 122,128 94,144 66,128 66,100" fill="#172047" stroke="#38bdf8" stroke-width="2"/>
+      <polygon points="286,84 314,100 314,128 286,144 258,128 258,100" fill="#172047" stroke="#38bdf8" stroke-width="2"/>
+      <polygon points="94,170 122,186 122,214 94,230 66,214 66,186" fill="#172047" stroke="#818cf8" stroke-width="2"/>
+      <polygon points="286,170 314,186 314,214 286,230 258,214 258,186" fill="#172047" stroke="#818cf8" stroke-width="2"/>
+      <polygon points="190,210 218,226 218,254 190,270 162,254 162,226" fill="#818cf8" fill-opacity="0.24" stroke="#818cf8" stroke-width="2.2"/>
+      <circle cx="190" cy="156" r="14" fill="#38bdf8" fill-opacity="0.25" stroke="#38bdf8" stroke-width="2"/>
+      <text x="190" y="290" text-anchor="middle" fill="#94a3b8" font-family="Consolas,monospace" font-size="11">MERKLE · LEDGER · VERIFIED</text>
+    </g>
+
+    <rect x="0.75" y="0.75" width="1198.5" height="418.5" rx="20" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  </g>
+</svg>

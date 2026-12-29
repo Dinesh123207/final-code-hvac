@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/readme-hero.svg" width="100%" alt="final-code-hvac — Project Banner" />
+</p>
+
 # CRPF IT System Log Analyzer (legacy repo name: final-code-hvac)
 
 ## Detailed Summary
